@@ -10,4 +10,4 @@
 ## Branching strategy
 * Main branch - production branch; do not touch, the final rebase will be from develop into main
 * Develop branch - working branch; here we will rebase your branch
-* Feature branch - we will create a new feature branch from develop each time we work on a new ticket; - naming convention: first-name/#<ticket-number>/ticket-summary; - ticket-number represents the number with # in front in your ticket title
+* Feature branch - we will create a new feature branch from develop each time we work on a new ticket; - naming convention: first-name/#ticket-number/ticket-summary; - ticket-number represents the number with # in front in your ticket title
